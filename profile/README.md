@@ -17,5 +17,3 @@ Our work brings together customisable storefronts, catalogue management and merc
 - **Practical design.** Clear interfaces and an architecture that can evolve with the product.
 
 The commerce platform is **in active development**. Public material is available here; application development remains in private repositories.
-
-[Explore Helioforge](https://helioforge.co)
